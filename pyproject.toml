@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+addopts = "--cov --cov-branch"
+
+[tool.coverage.run]
+source = ["domain", "application", "infrastructure", "presentation"]
+omit = ["tests/*"]
+
+[tool.coverage.report]
+skip_covered = false
